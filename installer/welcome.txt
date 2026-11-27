@@ -1,0 +1,18 @@
+Welcome to ShackClock, a free ham radio shack dashboard.
+
+What it shows:
+  - Large UTC and local clocks
+  - Live solar and geomagnetic numbers from NOAA
+  - A world map centered on your station, with the day/night line and a
+    propagation forecast for the band you choose
+  - HF band conditions, the NCDXF beacon schedule, and live DX cluster spots
+
+What you need:
+  - Windows 10 or 11 (64-bit) and an internet connection
+  - Your callsign and your grid square (or latitude/longitude)
+
+After installing, ShackClock opens a short Settings window. Enter your callsign
+and location, then click Save. Everything else has sensible defaults.
+
+Help is always available: press F1 in ShackClock, right-click and choose Help,
+or open "ShackClock Help" from the Start menu.

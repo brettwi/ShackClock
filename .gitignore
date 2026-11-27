@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local, per-user files
+config.json
+cache/
+shackclock.log*
+
+# Build output
+build/
+dist/
+*.spec

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShackClock Help</title>
+<style>
+  body { background-color: #101418; color: #e8e8e8; font-family: "Segoe UI", Arial, sans-serif;
+         font-size: 11pt; line-height: 1.45; margin: 16px; max-width: 900px; }
+  h1 { color: #00c8ff; font-size: 22pt; margin-bottom: 4px; }
+  h2 { color: #ff7d00; font-size: 15pt; margin-top: 28px; border-bottom: 1px solid #444; }
+  h3 { color: #00c8ff; font-size: 12pt; margin-top: 18px; }
+  a { color: #4fc3ff; }
+  p.tip { background-color: #1c2a1c; border-left: 4px solid #00dc00; padding: 6px 10px; }
+  p.warn { background-color: #2a221a; border-left: 4px solid #ff7d00; padding: 6px 10px; }
+  table { border-collapse: collapse; margin: 8px 0; }
+  td, th { border: 1px solid #555; padding: 4px 8px; vertical-align: top; }
+  th { background-color: #1c232b; color: #ffffff; text-align: left; }
+  kbd { background-color: #2a323c; border: 1px solid #666; padding: 0 5px; font-family: Consolas, monospace; }
+  img { border: 1px solid #555; max-width: 100%; height: auto; }
+  .small { color: #9a9a9a; font-size: 9.5pt; }
+</style>
+</head>
+<body>
+
+<h1>ShackClock Help</h1>
+<p class="small">Version 1.2 &middot; Press <kbd>F1</kbd> in ShackClock at any time to open this page.</p>
+
+<p>ShackClock turns a spare monitor into a ham radio "shack clock." It shows UTC and local
+time, live sun and space-weather numbers, a world map centered on your station with the
+day/night line, a propagation forecast, and live DX spots. It needs an internet connection
+and nothing else.</p>
+
+<p><b>Contents:</b>
+<a href="#start">1. Getting started</a> &middot;
+<a href="#station">2. Your station</a> &middot;
+<a href="#display">3. Monitor and appearance</a> &middot;
+<a href="#cluster">4. DX spots</a> &middot;
+<a href="#prop">5. Propagation</a> &middot;
+<a href="#screen">6. Reading the screen</a> &middot;
+<a href="#keys">7. Keys and mouse</a> &middot;
+<a href="#trouble">8. Troubleshooting</a> &middot;
+<a href="#uninstall">9. Uninstalling</a> &middot;
+<a href="#about">10. About</a></p>
+
+<!-- ================================================================== -->
+<h2><a name="start"></a>1. Getting started</h2>
+
+<h3>Installing</h3>
+<ol>
+  <li>Double-click <b>ShackClock-Setup.exe</b>.</li>
+  <li>If Windows shows a blue box that says <i>"Windows protected your PC"</i>, click
+      <b>More info</b>, then <b>Run anyway</b>. This appears because ShackClock is free and
+      isn't signed with a paid certificate. It doesn't mean anything is wrong.</li>
+  <li>Click <b>Next</b> on each page, then <b>Install</b>. No administrator password is
+      needed.</li>
+  <li>Leave <b>Launch ShackClock</b> ticked and click <b>Finish</b>.</li>
+</ol>
+<p>ShackClock appears in the Start menu, and on the desktop if you left that box ticked.</p>
+
+<h3>The first time it runs</h3>
+<p>ShackClock opens its <b>Settings</b> window and asks two things: your <b>callsign</b> and
+your <b>location</b>. Fill them in and click <b>Save</b>. That's all you need; the other
+settings have sensible defaults.</p>
+<p><img src="img/first_run.png" width="640" height="545" alt="First-run settings window"></p>
+
+<p class="tip"><b>Opening Settings later:</b> right-click anywhere on the dashboard and choose
+<b>Settings...</b>, or press <kbd>S</kbd>, or click your callsign at the top left (look for the
+small gear). Changes take effect as soon as you click <b>Save</b>.</p>
+
+<!-- ================================================================== -->
+<h2><a name="station"></a>2. Your station (Station tab)</h2>
+<p><img src="img/settings_station.png" width="640" height="522" alt="Station tab"></p>
+
+<table>
+<tr><th>Setting</th><th>What to enter</th></tr>
+<tr><td>Callsign</td><td>Your callsign exactly as you use it on the air, for example
+  <b>W1AW</b> or <b>PY6/WA6SXU</b>. It's shown on screen and used to log in to the DX
+  spot server.</td></tr>
+<tr><td>Location name</td><td>Optional. Your town, shown under your coordinates.</td></tr>
+<tr><td>Station location</td><td>Choose <b>one</b> of the two ways below.</td></tr>
+<tr><td>&nbsp;&nbsp;Grid square</td><td>Your Maidenhead locator, 4 or 6 characters, for
+  example <b>FN31</b> or <b>FN31pr</b>. Six characters is more accurate (about 5 km).
+  Capitals don't matter.</td></tr>
+<tr><td>&nbsp;&nbsp;Latitude / longitude</td><td>Decimal degrees. <b>North and east are
+  positive, south and west are negative.</b> Example: Hartford, CT is 41.76 and -72.69.
+  Salvador, Brazil is -12.98 and -38.45.</td></tr>
+<tr><td>Time zone</td><td>Leave it on <b>System (Windows local time)</b> unless you want
+  the "local" clock to show a different place. You can type part of a name, such as
+  "Chicago," to find a zone.</td></tr>
+</table>
+
+<p class="tip"><b>Don't know your grid square?</b> Your QRZ.com page shows it, and so do many
+"grid square locator" websites, where you click your house on a map. Or switch to
+latitude/longitude and copy the numbers from Google Maps (right-click your house; the first
+line of the menu is latitude, longitude).</p>
+<p>Under the location boxes, ShackClock shows the other form in green (your coordinates when
+you type a grid, or your grid when you type coordinates), so you can check it. Red text means
+the entry isn't valid yet.</p>
+
+<!-- ================================================================== -->
+<h2><a name="display"></a>3. Monitor and appearance (Display tab)</h2>
+<p><img src="img/settings_display.png" width="640" height="522" alt="Display tab"></p>
+
+<table>
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td>Show on</td><td>Which monitor ShackClock fills. <b>Automatic</b> picks the largest
+  screen, which is usually what you want with a laptop plus a big monitor. Each monitor is
+  listed with its resolution and refresh rate.</td></tr>
+<tr><td>Identify monitors</td><td>Shows a big number on every screen for a few seconds, so
+  you can tell which is which.</td></tr>
+<tr><td>Full screen</td><td>Ticked: ShackClock covers the whole monitor (best for a shack
+  display). Unticked: it opens in a normal window of the size you choose.</td></tr>
+<tr><td>Font</td><td>FreeSans is the classic look; any font on your PC works.</td></tr>
+<tr><td>Callsign colors</td><td>Click a color box to change the colors of your callsign
+  banner.</td></tr>
+<tr><td>24-hour clock</td><td>Applies to your local clock. The UTC clock is always 24-hour,
+  as is standard in ham radio.</td></tr>
+<tr><td>Distances</td><td>Kilometers or miles on the map and in the DX panel.</td></tr>
+<tr><td>Night dim</td><td>How dark the screen gets when you press <kbd>D</kbd> (handy in a
+  dark room at night).</td></tr>
+</table>
+
+<!-- ================================================================== -->
+<h2><a name="cluster"></a>4. DX spots (DX Cluster tab)</h2>
+<p><img src="img/settings_cluster.png" width="640" height="522" alt="DX Cluster tab"></p>
+<p>Spots come from a <i>DX cluster</i>, a free public server where hams post the stations they
+hear. Pick one from the <b>Cluster</b> list. They all carry much the same worldwide spots, so
+any choice works; choose a favorite or one near you.</p>
+
+<table>
+<tr><th>Setting</th><th>What it does</th></tr>
+<tr><td>Cluster</td><td>The spot server. Choose <b>Custom server...</b> at the bottom of the
+  list to type in any other cluster's address and port.</td></tr>
+<tr><td>If it is down, try the others</td><td>Keep this ticked so spots keep coming even if
+  your favorite server is offline.</td></tr>
+<tr><td>Login as</td><td>Leave blank to use your station callsign.</td></tr>
+<tr><td>Commands after login</td><td>Advanced, optional. Cluster commands sent after you log
+  in, one per line. Examples: <b>set/ft8</b> (VE7CC: show FT8 spots), <b>set/noft8</b>
+  (hide them).</td></tr>
+<tr><td>Test connection</td><td>Checks that the server answers. Green means OK.</td></tr>
+</table>
+
+<p class="warn"><b>Calls with a slash</b> (like PY6/WA6SXU or K1ABC/P): some clusters refuse
+them. ShackClock notices this and logs in with your home call (WA6SXU, K1ABC) instead. You
+can also type your home call in <b>Login as</b>.</p>
+<p>The two <b>Reverse Beacon Network</b> choices give automatic "skimmer" spots of CW and
+FT8 signals. They're very busy, which is great for seeing band openings.</p>
+
+<!-- ================================================================== -->
+<h2><a name="prop"></a>5. Propagation (Propagation tab)</h2>
+<p><img src="img/settings_propagation.png" width="640" height="522" alt="Propagation tab"></p>
+<p>These settings describe your station so the colored propagation map fits you. If you're
+not sure, the defaults (100 W, dipole at 10 m, SSB) suit a typical home station.</p>
+<table>
+<tr><th>Setting</th><th>What it means</th></tr>
+<tr><td>TX power</td><td>Your transmitter power in watts.</td></tr>
+<tr><td>Dipole height</td><td>How high your antenna is (the feet equivalent is shown). Higher
+  antennas reach farther on the low bands.</td></tr>
+<tr><td>Mode</td><td><b>SSB</b> (voice) needs the strongest signal, <b>CW</b> less, and
+  <b>FT8</b> works with very weak signals, so FT8 shows much more of the world as open.</td></tr>
+<tr><td>Local noise</td><td>How electrically noisy your location is. City or suburban homes:
+  <i>Residential</i>. Countryside: <i>Rural</i>.</td></tr>
+<tr><td>Start-up band</td><td>The band the map shows when ShackClock starts.</td></tr>
+<tr><td>90-day mean solar flux</td><td>Keep ticked for a steadier forecast.</td></tr>
+<tr><td>NOAA refresh</td><td>How often the sun and space-weather numbers are updated.</td></tr>
+</table>
+
+<!-- ================================================================== -->
+<h2><a name="screen"></a>6. Reading the screen</h2>
+<p><img src="img/dashboard.png" width="760" height="428" alt="The ShackClock dashboard"></p>
+
+<table>
+<tr><th>Panel</th><th>What it shows</th></tr>
+<tr><td>Callsign and clocks</td><td>Your callsign, the time in <b>UTC</b> (white, used for
+  logging), and your <b>local</b> time (orange).</td></tr>
+<tr><td>Solar / Geomagnetic</td><td><b>SFI</b> (solar flux: higher is better for the high
+  bands), <b>SSN</b> (sunspot number), <b>A</b> and <b>Kp</b> (geomagnetic activity: lower
+  is better). Green is good, yellow fair, red poor. The small graphs show the last 30 days of
+  SFI and 3 days of Kp. The bottom line shows when NOAA's data was last fetched.</td></tr>
+<tr><td>HF Band Conditions</td><td>For each band: the typical condition by <b>Day</b> and by
+  <b>Night</b>, and <b>Now</b>, the share of the world your station can reach at this hour.</td></tr>
+<tr><td>NCDXF Beacons</td><td>Eighteen beacons around the world take turns on 14.100, 18.110,
+  21.150, 24.930 and 28.200 MHz. This shows who is sending <b>now</b> and <b>next</b> on each
+  frequency. Tune in and listen: if you hear the beacon, the band is open to that place.</td></tr>
+<tr><td>DX</td><td>Details for the selected station: country, beam heading (short and long
+  path), distance, sunrise/sunset there, and the spot. Click a spot or the map to change
+  it.</td></tr>
+<tr><td>DE</td><td>Your station: grid, coordinates, sunrise and sunset (UTC and local), and
+  time to the next one.</td></tr>
+<tr><td>Map</td><td>The whole world as seen from your station: <b>you are in the middle</b>,
+  and a straight line from the center is the direction to point your beam. Rings are
+  distances. The dark side is night; the soft edge is the "gray line," often good for DX.
+  Colors show the chance of a contact on the selected band (red best, blue poor, no color
+  closed). Dots are recent spots, triangles are beacons transmitting now, and the yellow sun
+  marks where the sun is overhead.</td></tr>
+<tr><td>Propagation Map</td><td>Click a band button to change the map colors. The color bar
+  explains the percentages.</td></tr>
+<tr><td>DX Cluster</td><td>The newest spots at the top, colored by band. Click one to show it
+  on the map. Click the heading row to show only the selected band.</td></tr>
+</table>
+
+<!-- ================================================================== -->
+<h2><a name="keys"></a>7. Keys and mouse</h2>
+<table>
+<tr><th>Key / action</th><th>Does</th></tr>
+<tr><td>Right-click</td><td>Menu: Settings, Help, full screen, night dim, map colors, About, Quit</td></tr>
+<tr><td><kbd>F1</kbd></td><td>This help</td></tr>
+<tr><td><kbd>S</kbd></td><td>Settings</td></tr>
+<tr><td><kbd>1</kbd> &ndash; <kbd>9</kbd></td><td>Map band: 160, 80, 40, 30, 20, 17, 15, 12, 10 m</td></tr>
+<tr><td><kbd>P</kbd></td><td>Map colors on/off</td></tr>
+<tr><td><kbd>D</kbd></td><td>Night dim on/off</td></tr>
+<tr><td><kbd>F11</kbd></td><td>Full screen on/off (<kbd>Esc</kbd> leaves full screen)</td></tr>
+<tr><td><kbd>Q</kbd></td><td>Quit</td></tr>
+<tr><td>Click a spot</td><td>Show that station on the map</td></tr>
+<tr><td>Click the map</td><td>Show heading and distance to that point</td></tr>
+</table>
+
+<!-- ================================================================== -->
+<h2><a name="trouble"></a>8. Troubleshooting</h2>
+<table>
+<tr><th>Problem</th><th>Try this</th></tr>
+<tr><td>No DX spots</td><td>Look at the bottom-left of the DX Cluster panel for the status.
+  Open Settings &gt; DX Cluster, click <b>Test connection</b>, or pick another cluster. Make
+  sure your callsign is correct; most clusters refuse made-up calls.</td></tr>
+<tr><td>Solar numbers show "--"</td><td>The internet may be down, or NOAA's site may be busy.
+  ShackClock retries every few minutes by itself.</td></tr>
+<tr><td>Local time is wrong</td><td>Settings &gt; Station &gt; Time zone: choose <b>System</b>,
+  and check that the Windows clock is right.</td></tr>
+<tr><td>Opens on the wrong monitor</td><td>Settings &gt; Display &gt; Show on: pick the
+  monitor (use <b>Identify monitors</b>).</td></tr>
+<tr><td>Can't get out of full screen</td><td>Press <kbd>Esc</kbd>, or right-click &gt;
+  <b>Exit full screen</b>. Press <kbd>Q</kbd> to quit.</td></tr>
+<tr><td>Text looks too small or too big</td><td>ShackClock scales to fill the screen. In a
+  window, make the window bigger or use full screen.</td></tr>
+<tr><td>"Windows protected your PC"</td><td>Click <b>More info</b>, then <b>Run anyway</b>
+  (see Getting started).</td></tr>
+<tr><td>Start over with fresh settings</td><td>Quit ShackClock, press <kbd>Win</kbd>+<kbd>R</kbd>,
+  type <b>%APPDATA%\ShackClock</b> and press Enter, then delete <b>config.json</b>. The next
+  start shows the welcome window again.</td></tr>
+</table>
+<p>If you report a problem, include the file <b>shackclock.log</b> from that same folder.</p>
+
+<!-- ================================================================== -->
+<h2><a name="uninstall"></a>9. Uninstalling</h2>
+<p>Open Windows <b>Settings &gt; Apps &gt; Installed apps</b>, find <b>ShackClock</b>, and
+choose <b>Uninstall</b>. The uninstaller asks whether to also delete your settings.</p>
+
+<!-- ================================================================== -->
+<h2><a name="about"></a>10. About</h2>
+<p>ShackClock is free software for radio amateurs. Data comes from the NOAA Space Weather
+Prediction Center, public DX clusters, and AD1C's country files. The map uses Natural Earth
+(public domain); the font is GNU FreeFont. The propagation map is a built-in forecast model
+in the style of VOACAP. Treat it as a guide, not a guarantee.</p>
+<p>Your settings are stored on your PC only, in <b>%APPDATA%\ShackClock</b>. ShackClock sends
+nothing about you anywhere, except your callsign when it logs in to the DX cluster you
+choose.</p>
+
+</body>
+</html>
