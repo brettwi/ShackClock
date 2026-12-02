@@ -21,6 +21,8 @@ log = logging.getLogger(__name__)
 
 APP_NAME = "ShackClock"
 APP_VERSION = "1.2.0"
+APP_AUTHOR = "Brett Williams, WA6SXU"
+APP_FEEDBACK = "WA6SXU@ARRL.NET"
 
 if getattr(sys, "frozen", False):
     RESOURCE_DIR = Path(getattr(sys, "_MEIPASS", Path(sys.executable).parent))

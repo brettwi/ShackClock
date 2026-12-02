@@ -131,11 +131,17 @@ panel, delete its line; to add one, subclass `Panel`, implement `paint_body()`, 
 it a rectangle. Settings live in `shackclock/config.py` (defaults, presets) and
 `shackclock/settings_dialog.py` (the dialog).
 
+## Author and feedback
+
+ShackClock is written by Brett Williams, WA6SXU. Questions, bug reports and ideas:
+[WA6SXU@ARRL.NET](mailto:WA6SXU@ARRL.NET).
+
 ## License
 
 ShackClock is free software under the GNU General Public License v3 (see `LICENSE`). You
 may use, copy, share and modify it; if you distribute a modified version, share its source
-under the same license.
+under the same license. It is provided "as is", without warranty of any kind, including
+fitness for a particular purpose.
 
 ## Credits
 

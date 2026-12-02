@@ -9,7 +9,7 @@ from PyQt5.QtGui import QColor, QPainter
 from PyQt5.QtWidgets import QAction, QApplication, QMenu, QMessageBox, QWidget
 
 from . import theme
-from .config import APP_NAME, APP_VERSION, CONFIG_PATH, is_configured, save_config
+from .config import APP_AUTHOR, APP_FEEDBACK, APP_NAME, APP_VERSION, CONFIG_PATH, is_configured, save_config
 from .datahub import DataHub
 from .panels.bands import BandsPanel
 from .panels.beacons import BeaconPanel
@@ -160,12 +160,25 @@ class MainWindow(QWidget):
         self.dim.raise_()
 
     def _about(self):
-        QMessageBox.about(
-            self, f"About {APP_NAME}",
+        box = QMessageBox(self)
+        box.setWindowTitle(f"About {APP_NAME}")
+        box.setTextFormat(Qt.RichText)
+        box.setTextInteractionFlags(Qt.TextBrowserInteraction)     # clickable email link
+        box.setText(
             f"<b>{APP_NAME} {APP_VERSION}</b><br>Ham radio shack dashboard.<br><br>"
+            f"Author: {APP_AUTHOR}<br>"
+            f"Feedback: <a href='mailto:{APP_FEEDBACK}?subject={APP_NAME}%20{APP_VERSION}%20feedback'>"
+            f"{APP_FEEDBACK}</a><br><br>"
             "Solar data: NOAA SWPC. Spots: public DX clusters. Country data: AD1C cty.dat.<br>"
             "Map: Natural Earth (public domain). Font: GNU FreeFont.<br><br>"
+            "Free software under the GNU General Public License v3, provided \"as is\", "
+            "without warranty of any kind, including fitness for a particular purpose.<br><br>"
             f"Settings: {CONFIG_PATH}")
+        box.setIconPixmap(self.windowIcon().pixmap(64, 64))
+        from PyQt5.QtWidgets import QLabel
+        for label in box.findChildren(QLabel):
+            label.setOpenExternalLinks(True)                        # email link opens mail
+        box.exec_()
 
     def closeEvent(self, ev):
         self.hub.stop()
